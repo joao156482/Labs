@@ -25,8 +25,8 @@ def main():
                 break
             continue
         elif opcao == 1:
-            mostrar_vetor(vetor1, "Original")
-            mostrar_vetor(quatro_vetor(vetor1), "Resultado")
+            mostrar_vetor(f"Original: [{vetor1}]")
+            mostrar_vetor(f"Resultado: [{quatro_vetor(vetor1)}]")
 
         elif opcao == 2:
             percentagem, m = media_acima_da_media(vetor1)
