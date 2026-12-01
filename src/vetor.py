@@ -52,18 +52,17 @@ def ordenar_metade(vetor):
         centro = []
     return primeira_metade + centro + segunda_metade
 
-def calculo_soma_media_d():
-    d = int(input("Digite um número D: (vai dividir o vetor)"))
-    soma = []
-    for num in soma:
+def calculo_soma_media_d(vetor, d):
+    divisivel = []
+    for num in vetor:
         if num % d == 0:
-            soma.append(num)
-    if len(soma) == 0:
+            divisivel.append(num)
+    if len(divisivel) == 0:
         print(f"Nenhum número é dívisivel por {d}")
-    else:
-        media = sum(soma)/len(soma)
-        print(f"A soma por {d} do vetor escolhido é = {soma}")
-        print(f"A média por {d} do vetor escolhido é = {media}")
+    
+    soma = sum(divisivel)
+    media = sum(divisivel)/len(divisivel)
+    return soma, media
 
 def alugma_coisa_que_não_entendi():
     print("Bom dia")
