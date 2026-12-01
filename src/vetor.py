@@ -5,7 +5,7 @@ max = 28
 
 def vetor():
     vetor = list()
-    input(f"Introduza {n} valores entre {min} e {max} para formar a matriz: ")
+    print(f"Introduza {n} valores entre {min} e {max} para formar a matriz.")
     for i in range(n):
         while True:
             texto = input(f"Valor {i + 1}/{n}: ").strip()
@@ -86,7 +86,11 @@ def calculo_soma_media_d(vetor, d):
     return soma, media
 
 
-def leitor_de_um_segundo_vetor(vetor):
-    print("Bom dia")
+def leitor_de_um_segundo_vetor(vetor1, vetor2, k):
+    matriz = [vetor1, vetor2]
+    for linha in matriz:
+        for x in linha:
+            print(f"{x * k:4d}", end="")
+        print()
 
 
