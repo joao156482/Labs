@@ -32,14 +32,34 @@ def quatro_vetor(vetor):
             resultado.append(vetor[valor])
     return resultado
 
+
+
 def media(vetor):
     media = sum(vetor)/len(vetor)
     return media
- 
+
+
+def mais_proximo(vetor, alvo):
+    menor = abs(vetor[0] - alvo)
+    for num in vetor:
+        distancia = abs(num-alvo)
+        if distancia < menor:
+            distancia == menor
+
+    resultado = list()
+    for n in vetor:
+        if abs(n - alvo) == menor:
+            if n not in resultado:
+                resultado.append(n)
+
+    return resultado
+
+
 def media_acima_da_media(vetor):
     m = media(vetor)
     acima =  sum(1 for x in vetor if x > m)
     return 100 * acima / len(vetor),m  
+
 
 def ordenar_metade(vetor):
     len(vetor)
@@ -51,6 +71,7 @@ def ordenar_metade(vetor):
     else:
         centro = []
     return primeira_metade + centro + segunda_metade
+
 
 def calculo_soma_media_d(vetor, d):
     divisivel = []
@@ -64,5 +85,8 @@ def calculo_soma_media_d(vetor, d):
     media = sum(divisivel)/len(divisivel)
     return soma, media
 
-def alugma_coisa_que_não_entendi():
+
+def leitor_de_um_segundo_vetor(vetor):
     print("Bom dia")
+
+
