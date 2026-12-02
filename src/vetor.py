@@ -25,18 +25,16 @@ def media_acima_da_media(vetor):
 def mais_proximo(vetor, alvo):
     menor = abs(vetor[0] - alvo)
     for num in vetor:
-        distancia = abs(num-alvo)
+        distancia = abs(num - alvo)
         if distancia < menor:
-            distancia = menor
+            menor = distancia
 
-    resultado = list()
-    for n in vetor:
-        if abs(n - alvo) == menor:
-            if n not in resultado:
-                resultado.append(n)
-
+    resultado = []
+    for num in vetor:
+        if abs(num - alvo) == menor:
+            if num not in resultado:
+                resultado.append(num)
     return resultado
-
 
 def ordenar_metade(vetor):
     n = len(vetor)

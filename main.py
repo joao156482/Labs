@@ -32,10 +32,11 @@ def main():
             percentagem, m, acima = media_acima_da_media(vetor1)
             print(f"Média: {m:.2f} | Acima da média: {percentagem:.2f}%")
             mostrar_vetor(acima, "Valores acima da média")
-            
+
         elif opcao == 3:
             alvo = pedir_inteiro("Introduza o valor-alvo: ")
-            print(f"Mais próximo(s) de {alvo}: {mais_proximo(vetor1, alvo)}")
+            print(f"Valor(es) mais próximo(s) de {alvo}:")
+            mostrar_vetor(mais_proximo(vetor1, alvo), "Resultado")
 
         elif opcao == 4:
             mostrar_vetor(vetor1, "Original")
