@@ -15,8 +15,12 @@ def media(vetor):
 
 def media_acima_da_media(vetor):
     m = media(vetor)
-    acima =  sum(1 for x in vetor if x > m)
-    return 100 * acima / len(vetor),m  
+    acima = []
+    for x in vetor:
+        if x > m:
+            acima.append(x)
+    percentagem = 100 * len(acima) / len(vetor)
+    return percentagem, m, acima
 
 def mais_proximo(vetor, alvo):
     menor = abs(vetor[0] - alvo)

@@ -25,13 +25,14 @@ def main():
                 break
             continue
         elif opcao == 1:
-            mostrar_vetor(f"Original: [{vetor1}]")
-            mostrar_vetor(f"Resultado: [{quatro_vetor(vetor1)}]")
+            mostrar_vetor(vetor1, "Original")
+            mostrar_vetor(quatro_vetor(vetor1), "Resultado")
 
         elif opcao == 2:
-            percentagem, m = media_acima_da_media(vetor1)
+            percentagem, m, acima = media_acima_da_media(vetor1)
             print(f"Média: {m:.2f} | Acima da média: {percentagem:.2f}%")
-
+            mostrar_vetor(acima, "Valores acima da média")
+            
         elif opcao == 3:
             alvo = pedir_inteiro("Introduza o valor-alvo: ")
             print(f"Mais próximo(s) de {alvo}: {mais_proximo(vetor1, alvo)}")
