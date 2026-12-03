@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['académica_0',['Informação Académica',['../index.html#autotoc_md11',1,'']]]
+  ['0_20terminar_20o_20programa_0',['Opção 0 - Terminar o Programa',['../utilizacao.html#autotoc_md36',1,'']]]
 ];

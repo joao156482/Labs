@@ -124,6 +124,7 @@ Requisitos</h1>
 <li>Python 3</li>
 <li>Git</li>
 <li>Doxygen para a geração da documentação</li>
+<li>Graphviz para a geração de diagramas</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 Validação dos Dados</h1>
@@ -142,7 +143,7 @@ Funcionalidades</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">Quadrado dos elementos nos índices pares  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">Percentagem de valores acima da média  </td></tr>
+<td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">Percentagem de valores estritamente acima da média  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">3  </td><td class="markdownTableBodyNone">Determinação dos valores mais próximos de um alvo  </td></tr>
 <tr class="markdownTableRowEven">
@@ -164,6 +165,8 @@ Estrutura do Projeto</h1>
 |-- Imagens/
 |   |-- ubi.png
 |-- docs/
+|   |-- html/
+|   |-- latex/
 |-- src/
     |-- __init__.py
     |-- entrada.py
@@ -206,23 +209,50 @@ Tratamento de Erros</h1>
 <li>Solicitar confirmação antes de terminar o programa.</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Testes e Validação</h1>
+<p>Foram realizados 25 casos de teste manuais para verificar o funcionamento e a robustez da aplicação.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Categoria  </th><th class="markdownTableHeadRight">Testes realizados  </th><th class="markdownTableHeadRight">Testes bem-sucedidos  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Testes funcionais  </td><td class="markdownTableBodyRight">9  </td><td class="markdownTableBodyRight">9  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Testes matemáticos adicionais  </td><td class="markdownTableBodyRight">8  </td><td class="markdownTableBodyRight">8  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Testes de validação de entrada  </td><td class="markdownTableBodyRight">8  </td><td class="markdownTableBodyRight">8  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Total  </td><td class="markdownTableBodyRight">25  </td><td class="markdownTableBodyRight">25  </td></tr>
+</table>
+<p>Os testes incluíram situações normais, valores-limite, entradas inválidas, empates, vetores de dimensão ímpar, divisores negativos e multiplicação por zero.</p>
+<p>Todos os casos de teste realizados produziram os resultados esperados.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Tecnologias Utilizadas</h1>
 <ul>
 <li>Python</li>
 <li>Git</li>
 <li>GitHub</li>
 <li>Doxygen</li>
+<li>Graphviz</li>
 <li>Markdown</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Informação Académica</h1>
 <ul>
-<li>Universidade da Beira Interior (UBI)</li>
+<li>Instituição: Universidade da Beira Interior (UBI)</li>
 <li>Unidade Curricular: Laboratórios de Informática</li>
 <li>Ano Letivo: 2026/2027</li>
 <li>Docente: Tiago Roxo</li>
+<li>Grupo: 4</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+Elementos do Grupo</h1>
+<ol type="1">
+<li>Nima Hesam</li>
+<li>João Carlos Carvalho Gonçalves</li>
+<li>Bernardo João Caçador Ribeiro</li>
+<li>Rodrigo Frias Azevedo</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 Versão</h1>
 <p>26/27 </p>
 </div></div><!-- PageDoc -->

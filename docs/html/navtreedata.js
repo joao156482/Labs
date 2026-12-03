@@ -26,6 +26,8 @@ var NAVTREE =
 [
   [ "Trabalho Prático", "index.html", [
     [ "Trabalho Prático - Laboratórios de Informática", "index.html", "index" ],
+    [ "Testes e Validação", "testes.html", null ],
+    [ "Guia de Utilização", "utilizacao.html", null ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]

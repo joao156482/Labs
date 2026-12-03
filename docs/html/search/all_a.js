@@ -1,8 +1,12 @@
 var searchData=
 [
-  ['pausa_0',['pausa',['../complementos_8py.html#a0b62956ec090f70c49ed322144a18c6c',1,'src::complementos']]],
-  ['pedir_5finteiro_1',['pedir_inteiro',['../entrada_8py.html#a72a9d7d9daca9bff95d5c1393a733a46',1,'src::entrada']]],
-  ['prático_20laboratórios_20de_20informática_2',['Trabalho Prático - Laboratórios de Informática',['../index.html',1,'']]],
-  ['programa_3',['Execução do Programa',['../index.html#autotoc_md7',1,'']]],
-  ['projeto_4',['Projeto',['../index.html#autotoc_md1',1,'Descrição do Projeto'],['../index.html#autotoc_md5',1,'Estrutura do Projeto']]]
+  ['e_20média_20dos_20divisíveis_0',['Operação 5 - Soma e Média dos Divisíveis',['../utilizacao.html#autotoc_md34',1,'']]],
+  ['e_20validação_1',['e Validação',['../testes.html',1,'Testes e Validação'],['../index.html#autotoc_md10',1,'Testes e Validação'],['../utilizacao.html#autotoc_md38',1,'Testes e Validação']]],
+  ['elementos_2',['Operação 1 - Quadrado dos Elementos',['../utilizacao.html#autotoc_md30',1,'']]],
+  ['elementos_20do_20grupo_3',['Elementos do Grupo',['../index.html#autotoc_md13',1,'']]],
+  ['entrada_4',['Validação de Entrada',['../testes.html#autotoc_md20',1,'']]],
+  ['entrada_2epy_5',['entrada.py',['../entrada_8py.html',1,'']]],
+  ['erros_6',['Erros',['../testes.html#autotoc_md21',1,'Correção de Erros'],['../index.html#autotoc_md9',1,'Tratamento de Erros']]],
+  ['estrutura_20do_20projeto_7',['Estrutura do Projeto',['../index.html#autotoc_md5',1,'']]],
+  ['execução_20do_20programa_8',['Execução do Programa',['../index.html#autotoc_md7',1,'']]]
 ];

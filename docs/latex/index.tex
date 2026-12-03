@@ -11,6 +11,7 @@ O programa permite realizar diversas operações matemáticas sobre vetores e ma
 \item Python 3
 \item Git
 \item Doxygen para a geração da documentação
+\item Graphviz para a geração de diagramas
 \end{DoxyItemize}\hypertarget{index_autotoc_md3}{}\doxysection{\texorpdfstring{Validação dos Dados}{Validação dos Dados}}\label{index_autotoc_md3}
 O programa solicita um vetor com as seguintes características:
 
@@ -25,7 +26,7 @@ O programa solicita um vetor com as seguintes características:
 \begin{DoxyTable}{2}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Opção  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Descrição  \\
 1  &Quadrado dos elementos nos índices pares  \\
-2  &Percentagem de valores acima da média  \\
+2  &Percentagem de valores estritamente acima da média  \\
 3  &Determinação dos valores mais próximos de um alvo  \\
 4  &Ordenação das metades por ordem crescente e decrescente  \\
 5  &Soma e média dos elementos divisíveis por d  \\
@@ -41,6 +42,8 @@ O programa solicita um vetor com as seguintes características:
 |-- Imagens/
 |   |-- ubi.png
 |-- docs/
+|   |-- html/
+|   |-- latex/
 |-- src/
     |-- __init__.py
     |-- entrada.py
@@ -84,20 +87,44 @@ O programa inclui mecanismos para:
 \item Impedir a utilização de um divisor igual a zero.
 \item Tratar situações sem elementos divisíveis.
 \item Solicitar confirmação antes de terminar o programa.
-\end{DoxyItemize}\hypertarget{index_autotoc_md10}{}\doxysection{\texorpdfstring{Tecnologias Utilizadas}{Tecnologias Utilizadas}}\label{index_autotoc_md10}
+\end{DoxyItemize}\hypertarget{index_autotoc_md10}{}\doxysection{\texorpdfstring{Testes e Validação}{Testes e Validação}}\label{index_autotoc_md10}
+Foram realizados 25 casos de teste manuais para verificar o funcionamento e a robustez da aplicação.
+
+
+\begin{DoxyTable}{3}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Categoria  &\SetCell{r,bg=\tableheadbgcolor,font=\bfseries}Testes realizados  &\SetCell{r,bg=\tableheadbgcolor,font=\bfseries}Testes bem-\/sucedidos  \\
+Testes funcionais  &\SetCell{r}9  &\SetCell{r}9  \\
+Testes matemáticos adicionais  &\SetCell{r}8  &\SetCell{r}8  \\
+Testes de validação de entrada  &\SetCell{r}8  &\SetCell{r}8  \\
+Total  &\SetCell{r}25  &\SetCell{r}25  \\
+\end{DoxyTable}
+
+
+Os testes incluíram situações normais, valores-\/limite, entradas inválidas, empates, vetores de dimensão ímpar, divisores negativos e multiplicação por zero.
+
+Todos os casos de teste realizados produziram os resultados esperados.\hypertarget{index_autotoc_md11}{}\doxysection{\texorpdfstring{Tecnologias Utilizadas}{Tecnologias Utilizadas}}\label{index_autotoc_md11}
 
 \begin{DoxyItemize}
 \item Python
 \item Git
 \item Git\+Hub
 \item Doxygen
+\item Graphviz
 \item Markdown
-\end{DoxyItemize}\hypertarget{index_autotoc_md11}{}\doxysection{\texorpdfstring{Informação Académica}{Informação Académica}}\label{index_autotoc_md11}
+\end{DoxyItemize}\hypertarget{index_autotoc_md12}{}\doxysection{\texorpdfstring{Informação Académica}{Informação Académica}}\label{index_autotoc_md12}
 
 \begin{DoxyItemize}
-\item Universidade da Beira Interior (UBI)
+\item Instituição: Universidade da Beira Interior (UBI)
 \item Unidade Curricular: Laboratórios de Informática
 \item Ano Letivo: 2026/\+2027
 \item Docente: Tiago Roxo
-\end{DoxyItemize}\hypertarget{index_autotoc_md12}{}\doxysection{\texorpdfstring{Versão}{Versão}}\label{index_autotoc_md12}
+\item Grupo: 4
+\end{DoxyItemize}\hypertarget{index_autotoc_md13}{}\doxysection{\texorpdfstring{Elementos do Grupo}{Elementos do Grupo}}\label{index_autotoc_md13}
+
+\begin{DoxyEnumerate}
+\item Nima Hesam
+\item João Carlos Carvalho Gonçalves
+\item Bernardo João Caçador Ribeiro
+\item Rodrigo Frias Azevedo
+\end{DoxyEnumerate}\hypertarget{index_autotoc_md14}{}\doxysection{\texorpdfstring{Versão}{Versão}}\label{index_autotoc_md14}
 26/\+27 
