@@ -24,12 +24,16 @@
 */
 var NAVTREE =
 [
-  [ "Trabalho Prático", "index.html", ]
+  [ "Trabalho Prático", "index.html", [
+    [ "Files", "files.html", [
+      [ "File List", "files.html", "files_dup" ]
+    ] ]
+  ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"index.html"
+"complementos_8py.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

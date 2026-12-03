@@ -1,0 +1,69 @@
+\doxysection{src/entrada.py File Reference}
+\hypertarget{entrada_8py}{}\label{entrada_8py}\index{src/entrada.py@{src/entrada.py}}
+
+
+Funções de leitura e validação de dados.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{entrada_8py_ab0dbf23db94907f7df4ce134af6728b1}{src.\+entrada.\+pedir\+\_\+inteiro}} (mensagem, \mbox{\hyperlink{entrada_8py_ac62d941c01e6d0ec1dc13c7182d55590}{min}}=None, \mbox{\hyperlink{entrada_8py_ab5d361c6b4e71db1b406b45e4b816513}{max}}=None)
+\begin{DoxyCompactList}\small\item\em Solicita e valida um número inteiro. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{entrada_8py_a55f2782ab4080383f4438167b25f2d23}{src.\+entrada.\+ler\+\_\+vetor}} ()
+\begin{DoxyCompactList}\small\item\em Lê um vetor de números inteiros. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{entrada_8py_ac26c2788df22e97c90dabdfeca4bfe79}\label{entrada_8py_ac26c2788df22e97c90dabdfeca4bfe79} 
+int {\bfseries src.\+entrada.\+n} = 14
+\begin{DoxyCompactList}\small\item\em Número de elementos do vetor. \end{DoxyCompactList}\item 
+\Hypertarget{entrada_8py_ac62d941c01e6d0ec1dc13c7182d55590}\label{entrada_8py_ac62d941c01e6d0ec1dc13c7182d55590} 
+int {\bfseries src.\+entrada.\+min} = 3
+\begin{DoxyCompactList}\small\item\em Valor mínimo permitido. \end{DoxyCompactList}\item 
+\Hypertarget{entrada_8py_ab5d361c6b4e71db1b406b45e4b816513}\label{entrada_8py_ab5d361c6b4e71db1b406b45e4b816513} 
+int {\bfseries src.\+entrada.\+max} = 28
+\begin{DoxyCompactList}\small\item\em Valor máximo permitido. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Funções de leitura e validação de dados. 
+
+Valida os números inteiros introduzidos pelo utilizador e garante o cumprimento dos limites definidos. 
+
+\doxysubsection{Function Documentation}
+\Hypertarget{entrada_8py_a55f2782ab4080383f4438167b25f2d23}\label{entrada_8py_a55f2782ab4080383f4438167b25f2d23} 
+\index{entrada.py@{entrada.py}!ler\_vetor@{ler\_vetor}}
+\index{ler\_vetor@{ler\_vetor}!entrada.py@{entrada.py}}
+\doxysubsubsection{\texorpdfstring{ler\_vetor()}{ler\_vetor()}}
+{\footnotesize\ttfamily src.\+entrada.\+ler\+\_\+vetor (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Lê um vetor de números inteiros. 
+
+Solicita n valores dentro do intervalo permitido e valida cada elemento antes de o adicionar ao vetor. \begin{DoxyReturn}{Returns}
+Lista de números inteiros validados. 
+\end{DoxyReturn}
+\Hypertarget{entrada_8py_ab0dbf23db94907f7df4ce134af6728b1}\label{entrada_8py_ab0dbf23db94907f7df4ce134af6728b1} 
+\index{entrada.py@{entrada.py}!pedir\_inteiro@{pedir\_inteiro}}
+\index{pedir\_inteiro@{pedir\_inteiro}!entrada.py@{entrada.py}}
+\doxysubsubsection{\texorpdfstring{pedir\_inteiro()}{pedir\_inteiro()}}
+{\footnotesize\ttfamily src.\+entrada.\+pedir\+\_\+inteiro (\begin{DoxyParamCaption}\item[{}]{mensagem,  }\item[{}]{min = {\ttfamily None},  }\item[{}]{max = {\ttfamily None} }\end{DoxyParamCaption})}
+
+
+
+Solicita e valida um número inteiro. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mensagem} & Mensagem apresentada ao utilizador. \\
+\hline
+{\em min} & Limite mínimo permitido (opcional). \\
+\hline
+{\em max} & Limite máximo permitido (opcional). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Número inteiro validado. 
+\end{DoxyReturn}
