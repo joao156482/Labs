@@ -25,6 +25,7 @@
 var NAVTREE =
 [
   [ "Trabalho Prático", "index.html", [
+    [ "Trabalho Prático - Laboratórios de Informática", "index.html", "index" ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]
@@ -36,5 +37,6 @@ var NAVTREEINDEX =
 "complementos_8py.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

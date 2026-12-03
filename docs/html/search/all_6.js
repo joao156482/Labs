@@ -1,5 +1,8 @@
 var searchData=
 [
-  ['pausa_0',['pausa',['../complementos_8py.html#adc54b76b5fad5a3fd0701fdec0a7544c',1,'src::complementos']]],
-  ['pedir_5finteiro_1',['pedir_inteiro',['../entrada_8py.html#ab0dbf23db94907f7df4ce134af6728b1',1,'src::entrada']]]
+  ['l_0',['l',['../complementos_8py.html#a38c993b512ae301511a71eb81dbe5c0b',1,'src::complementos']]],
+  ['laboratórios_20de_20informática_1',['Trabalho Prático - Laboratórios de Informática',['../index.html',1,'']]],
+  ['leitor_5fde_5fum_5fsegundo_5fvetor_2',['leitor_de_um_segundo_vetor',['../vetor_8py.html#a454091761b8180317d4d31feb32c1dfb',1,'src::vetor']]],
+  ['ler_5fvetor_3',['ler_vetor',['../entrada_8py.html#ab58d62a68e5f2affaf7721d9ae44d9bc',1,'src::entrada']]],
+  ['linhas_4',['linhas',['../complementos_8py.html#a191a13ca517bd09cc8d817a1af716608',1,'src::complementos']]]
 ];

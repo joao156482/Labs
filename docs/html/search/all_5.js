@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['ordenar_5fmetade_0',['ordenar_metade',['../vetor_8py.html#a48d30e24535828226c1d37d585b54b92',1,'src::vetor']]]
+  ['informática_0',['Trabalho Prático - Laboratórios de Informática',['../index.html',1,'']]],
+  ['informação_20académica_1',['Informação Académica',['../index.html#autotoc_md11',1,'']]]
 ];
