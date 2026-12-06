@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['laboratórios_20de_20informática_0',['Trabalho Prático - Laboratórios de Informática',['../md_README.html',1,'']]]
+  ['utilizar_0',['Como utilizar',['../utilizacao.html',1,'index']]]
 ];
