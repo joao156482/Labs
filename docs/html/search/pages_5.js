@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['5_20soma_20e_20média_20dos_20divisíveis_0',['Operação 5 - Soma e Média dos Divisíveis',['../utilizacao.html#autotoc_md34',1,'']]]
+  ['prático_0',['Trabalho Prático',['../index.html',1,'']]],
+  ['prático_20laboratórios_20de_20informática_1',['Trabalho Prático - Laboratórios de Informática',['../md_README.html',1,'']]]
 ];

@@ -1,18 +1,10 @@
 var indexSectionsWithContent =
 {
-<<<<<<< HEAD
-  0: "acdeflmnopqrtuví",
+  0: "acdefgilmnopqrtuví",
   1: "cemv",
   2: "clmopqt",
   3: "lmn",
-  4: "acptu"
-=======
-  0: "0123456acdefgilmnopqrstuv",
-  1: "cemv",
-  2: "clmopqt",
-  3: "lmn",
-  4: "0123456acdefgilmopqrstuv"
->>>>>>> 848777a0f0f62ba33875662d469fbde7c0d088be
+  4: "acdilptu"
 };
 
 var indexSectionNames =

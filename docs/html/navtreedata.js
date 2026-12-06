@@ -25,7 +25,6 @@
 var NAVTREE =
 [
   [ "Trabalho Prático", "index.html", [
-<<<<<<< HEAD
     [ "Como utilizar", "utilizacao.html", [
       [ "Autores", "index.html#autotoc_md2", null ],
       [ "Índice", "index.html#autotoc_md3", [
@@ -36,11 +35,22 @@ var NAVTREE =
     ] ],
     [ "Arquitetura", "arquitetura.html", null ],
     [ "Testes", "testes.html", null ],
-=======
-    [ "Trabalho Prático - Laboratórios de Informática", "index.html", "index" ],
-    [ "Testes e Validação", "testes.html", null ],
-    [ "Guia de Utilização", "utilizacao.html", null ],
->>>>>>> 848777a0f0f62ba33875662d469fbde7c0d088be
+    [ "Trabalho Prático - Laboratórios de Informática", "md_README.html", [
+      [ "Descrição do Projeto", "md_README.html#autotoc_md10", null ],
+      [ "Requisitos", "md_README.html#autotoc_md11", null ],
+      [ "Validação dos Dados", "md_README.html#autotoc_md12", null ],
+      [ "Funcionalidades", "md_README.html#autotoc_md13", null ],
+      [ "Estrutura do Projeto", "md_README.html#autotoc_md14", null ],
+      [ "Organização dos Módulos", "md_README.html#autotoc_md15", null ],
+      [ "Execução do Programa", "md_README.html#autotoc_md16", null ],
+      [ "Documentação", "md_README.html#autotoc_md17", null ],
+      [ "Tratamento de Erros", "md_README.html#autotoc_md18", null ],
+      [ "Testes e Validação", "md_README.html#autotoc_md19", null ],
+      [ "Tecnologias Utilizadas", "md_README.html#autotoc_md20", null ],
+      [ "Informação Académica", "md_README.html#autotoc_md21", null ],
+      [ "Elementos do Grupo", "md_README.html#autotoc_md22", null ],
+      [ "Versão", "md_README.html#autotoc_md23", null ]
+    ] ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]
@@ -52,6 +62,5 @@ var NAVTREEINDEX =
 "arquitetura.html"
 ];
 
-const SYNCONMSG = 'click to disable panel synchronization';
-const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+var SYNCONMSG = 'click to disable panel synchronisation';
+var SYNCOFFMSG = 'click to enable panel synchronisation';
