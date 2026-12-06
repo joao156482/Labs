@@ -1,7 +1,8 @@
 var searchData=
 [
-  ['l_0',['l',['../complementos_8py.html#a38c993b512ae301511a71eb81dbe5c0b',1,'src::complementos']]],
-  ['leitor_5fde_5fum_5fsegundo_5fvetor_1',['leitor_de_um_segundo_vetor',['../vetor_8py.html#acbf75475b977323b3d5b08d66d6a08e0',1,'src::vetor']]],
-  ['ler_5fvetor_2',['ler_vetor',['../entrada_8py.html#a55f2782ab4080383f4438167b25f2d23',1,'src::entrada']]],
-  ['linhas_3',['linhas',['../complementos_8py.html#a3bf3c6a9f152bf61996fa6ac5fb7109c',1,'src::complementos']]]
+  ['dados_20de_20entrada_0',['Dados de entrada',['../utilizacao.html#autotoc_md7',1,'']]],
+  ['de_20entrada_1',['Dados de entrada',['../utilizacao.html#autotoc_md7',1,'']]],
+  ['de_20entradas_2',['Validação de entradas',['../testes.html#autotoc_md5',1,'']]],
+  ['de_20execução_3',['Fluxo de execução',['../arquitetura.html#autotoc_md1',1,'']]],
+  ['de_20resultados_20esperados_4',['Exemplos de resultados esperados',['../testes.html#autotoc_md4',1,'']]]
 ];

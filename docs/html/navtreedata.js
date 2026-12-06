@@ -25,6 +25,16 @@
 var NAVTREE =
 [
   [ "Trabalho Prático", "index.html", [
+    [ "Como utilizar", "utilizacao.html", [
+      [ "Autores", "index.html#autotoc_md2", null ],
+      [ "Índice", "index.html#autotoc_md3", [
+        [ "Execução", "utilizacao.html#autotoc_md6", null ],
+        [ "Dados de entrada", "utilizacao.html#autotoc_md7", null ],
+        [ "Menu", "utilizacao.html#autotoc_md8", null ]
+      ] ]
+    ] ],
+    [ "Arquitetura", "arquitetura.html", null ],
+    [ "Testes", "testes.html", null ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]
@@ -33,7 +43,7 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"complementos_8py.html"
+"arquitetura.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

@@ -1,0 +1,18 @@
+\doxysection{Arquitetura}
+\hypertarget{arquitetura}{}\label{arquitetura}\index{Arquitetura@{Arquitetura}}
+\hypertarget{arquitetura_autotoc_md0}{}\doxysubsubsection{\texorpdfstring{Módulos}{Módulos}}\label{arquitetura_autotoc_md0}
+
+\begin{DoxyItemize}
+\item \doxylink{main_8py}{main.\+py}\+: menu e ciclo principal do programa.
+\item \doxylink{entrada_8py}{src/entrada.\+py}\+: leitura e validação dos dados.
+\item \doxylink{vetor_8py}{src/vetor.\+py}\+: operações sobre vetores e matrizes.
+\item \doxylink{complementos_8py}{src/complementos.\+py}\+: funções auxiliares da interface.
+\end{DoxyItemize}\hypertarget{arquitetura_autotoc_md1}{}\doxysubsubsection{\texorpdfstring{Fluxo de execução}{Fluxo de execução}}\label{arquitetura_autotoc_md1}
+
+\begin{DoxyItemize}
+\item É lido o vetor inicial com ler\+\_\+vetor.
+\item É apresentado o menu e validada a opção escolhida.
+\item É executada a operação correspondente.
+\item O programa aguarda a tecla Enter e volta ao menu.
+\item O ciclo termina quando o utilizador escolhe 0 e confirma. 
+\end{DoxyItemize}
