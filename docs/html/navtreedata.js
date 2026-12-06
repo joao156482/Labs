@@ -25,6 +25,7 @@
 var NAVTREE =
 [
   [ "Trabalho Prático", "index.html", [
+<<<<<<< HEAD
     [ "Como utilizar", "utilizacao.html", [
       [ "Autores", "index.html#autotoc_md2", null ],
       [ "Índice", "index.html#autotoc_md3", [
@@ -35,6 +36,11 @@ var NAVTREE =
     ] ],
     [ "Arquitetura", "arquitetura.html", null ],
     [ "Testes", "testes.html", null ],
+=======
+    [ "Trabalho Prático - Laboratórios de Informática", "index.html", "index" ],
+    [ "Testes e Validação", "testes.html", null ],
+    [ "Guia de Utilização", "utilizacao.html", null ],
+>>>>>>> 848777a0f0f62ba33875662d469fbde7c0d088be
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]
@@ -46,5 +52,6 @@ var NAVTREEINDEX =
 "arquitetura.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

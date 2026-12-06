@@ -1,5 +1,6 @@
 var searchData=
 [
+<<<<<<< HEAD
   ['módulos_0',['Módulos',['../arquitetura.html#autotoc_md0',1,'']]],
   ['main_1',['main',['../main_8py.html#a3140e9a5b6a71ffbf498198cfc471b88',1,'main']]],
   ['main_2epy_2',['main.py',['../main_8py.html',1,'']]],
@@ -11,4 +12,7 @@ var searchData=
   ['min_8',['min',['../entrada_8py.html#ac62d941c01e6d0ec1dc13c7182d55590',1,'src::entrada']]],
   ['mostrar_5fmenu_9',['mostrar_menu',['../main_8py.html#aa9394164f46ea5f393c10ff39ec5b407',1,'main']]],
   ['mostrar_5fvetor_10',['mostrar_vetor',['../complementos_8py.html#ab1a0f341ac88f4f425d4d7a47ad13146',1,'src::complementos']]]
+=======
+  ['6_20multiplicação_20de_20uma_20matriz_0',['Operação 6 - Multiplicação de uma Matriz',['../utilizacao.html#autotoc_md35',1,'']]]
+>>>>>>> 848777a0f0f62ba33875662d469fbde7c0d088be
 ];

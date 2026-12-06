@@ -1,5 +1,5 @@
 var main_8py =
 [
-    [ "main", "main_8py.html#a3140e9a5b6a71ffbf498198cfc471b88", null ],
-    [ "mostrar_menu", "main_8py.html#aa9394164f46ea5f393c10ff39ec5b407", null ]
+    [ "main.main", "main_8py.html#a51af30a60f9f02777c6396b8247e356f", null ],
+    [ "main.mostrar_menu", "main_8py.html#a817006d93d9e660e67e5740f84d0a9a5", null ]
 ];
